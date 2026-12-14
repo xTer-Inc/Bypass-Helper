@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "Bypass Helper",
+  "version": "1.0.0",
+  "description": "Giữ bộ đếm thời gian khi chuyển tab, tự động nhận diện & hỗ trợ vượt link rút gọn, tự động click và cuộn trang.",
+  "author": "xTer-Inc",
+  "homepage_url": "https://github.com/xTer-Inc",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Bypass Helper v1.0.0",
+    "default_icon": {
+      "16": "icon.png",
+      "32": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "content/shorteners.js",
+        "content/utils.js",
+        "content/detector.js",
+        "content/injected-bridge.js",
+        "content/captcha.js",
+        "content/tasks.js",
+        "content/widget.js",
+        "content/main.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content/injected.js", "icon.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
