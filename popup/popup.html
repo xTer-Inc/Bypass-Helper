@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bypass Helper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="glass">
+    <header class="header">
+      <img class="logo" src="../icon.png" alt="logo" />
+      <div class="brand">
+        <h1>Bypass Helper</h1>
+        <span class="ver">v1.0.0</span>
+      </div>
+    </header>
+
+    <section class="status" id="statusBox">
+      <div class="status-dot" id="dot"></div>
+      <div class="status-text" id="statusText">Đang kiểm tra trang…</div>
+    </section>
+
+    <section class="dest" id="destBox">
+      <div class="label">Link đích</div>
+      <div class="dest-url" id="destUrl">—</div>
+    </section>
+
+    <section class="actions">
+      <button class="btn" id="btnTop">
+        <span>↑</span> Cuộn lên đầu
+      </button>
+      <button class="btn" id="btnBottom">
+        <span>↓</span> Cuộn xuống cuối
+      </button>
+      <button class="btn primary" id="btnTask">
+        <span>⚡</span> Bật/Tắt tự động
+      </button>
+      <button class="btn" id="btnWidget">
+        <span>👁</span> Mở widget
+      </button>
+    </section>
+
+    <footer class="footer">
+      <a href="https://www.facebook.com/richardisme.us/" target="_blank" rel="noopener">Facebook</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/xTer-Inc" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
